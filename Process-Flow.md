@@ -1,4 +1,3 @@
-###**The Process**
 Like with everything there is a certain process that is followed in order to achieve a goal. The goal with MusicShare is to have a text message perform commands on a Bose SoundTouch enabled device.
 
 ####Step 1: Bose SoundTouch API/Media Cotent API
