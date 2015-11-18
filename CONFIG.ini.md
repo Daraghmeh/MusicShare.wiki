@@ -18,6 +18,15 @@ This a very important step in order to ensure the program runs correctly. The CO
 
 * `master_name = Master Chief` > The name you like to give to the admin
 
+
+***
+
+`[volume]` > This is for protection from users blasting or muting your Bose speaker
+
+`volume_max = 90`
+
+`volume_min = 10`
+
 ***
 
 `[speaker]`
@@ -28,11 +37,23 @@ This a very important step in order to ensure the program runs correctly. The CO
 
 ***
 
-`[volume]` > This is for protection from users blasting or muting your Bose speaker
+`[deezer]` > [Deezer API](https://developers.deezer.com/api)
 
-`volume_max = 90`
+`apiKey = nyYcKxiCF956454ca062b47cYMqTwxo56454ca062b849Yxxxx`
 
-`volume_min = 10`
+***
+
+`[musixmatch]` > [MusixMatch API](https://developer.musixmatch.com/)
+
+`apikey = 8f7a8a59f11c724adb52fc6da0e7xxxx`
+
+***
+
+`[spotify]` > [Spotfiy API](https://developer.spotify.com/)
+
+`clientID = 457b9891f8fb4399bf2fea34c9ccxxxx`
+
+`clientSecret = 79a99f468fba4bbe842efb61735xxxx`
 
 ***
 
@@ -45,20 +66,3 @@ This a very important step in order to ensure the program runs correctly. The CO
 `number = +17548881111` > The number you have connected your NGROK tunnel too.
 
 ***
-
-`[deezer]` > [Deezer API](https://developers.deezer.com/api)
-
-`apiKey = nyYcKxiCF956454ca062b47cYMqTwxo56454ca062b849Yxxxx`
-
-***
-
-`[spotify]` > [Spotfiy API](https://developer.spotify.com/)
-
-`clientID = 457b9891f8fb4399bf2fea34c9ccxxxx`
-
-`clientSecret = 79a99f468fba4bbe842efb61735xxxx`
-
-***
-`[musixmatch]` > [MusixMatch API](https://developer.musixmatch.com/)
-
-`apikey = 8f7a8a59f11c724adb52fc6da0e7xxxx`
