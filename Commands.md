@@ -11,13 +11,16 @@
 ⦿ To Use Spotify: `BSpotify Lose Yourself by `
 
 ⦿ **Volume**,  controls the speakers volumes with an integer from 0-100.
+
 `BVolume 20`or `BVolume Up`or `BVolume Down`
 
 ----------
 ####**Special Playlists**
 
 ◘ **Top Playlist** , is an **organic** playlist that will grow as you continue to use MusicShare. This is done by registering the top 10 songs based on the how often played and highest thumbs up. These top 10 songs will then be stored in a special playlist. So if you or your friends can not figure out a song to play, you can simply play this playlist and instantly have everyone's favorite song playing.
-`BTop` - Adds this playlist to the current queue
+
+`BTop` - Adds this playlist to the current queue.
+
 `BTopClear` - Clears the current queue then adds this playlist.
 
 ◘ **Genre Playlist** , is a playlist that will be generated using a genre type *(Rock, Jazz, and etc)*. This playlist can be as large as you like. 
@@ -42,7 +45,8 @@
 ⦿ **BPower**, Allows user to turn the speaker on/off.
 `BPower On or BPower Off`
 
-⦿ **Select Preset(s)**, Allows users to quickly access preset streaming music platforms, playlists, or etc. There are six total presets stored on the Bose speaker. 
+⦿ **Select Preset(s)**, Allows users to quickly access preset streaming music platforms, playlists, or etc. There are six total presets stored on the Bose speaker.
+
 `BInput Preset 1`, `BInput Preset 2`, and etc.
 
 ⦿ **Select AUX**, Allows users to select AUX input. 
