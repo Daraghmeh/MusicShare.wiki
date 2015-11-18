@@ -3,7 +3,7 @@ Like with everything there is a certain process that is followed in order to ach
 ####Step 1: Bose SoundTouch API/Media Cotent API
  
  - Research API structure
- - Find/Test all commands below
+ - Create new functions for the needs of MusicShare
  
 ####Step 2: NGROK
  
