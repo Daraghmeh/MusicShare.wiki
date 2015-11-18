@@ -1,4 +1,4 @@
-###**How to setup [Twilio](https://www.twilio.com/) :**
+###**[Twilio](https://www.twilio.com/) :**
  
  1. Create an Account
  2. Create a Number # (With Capabilities set to ANY)
