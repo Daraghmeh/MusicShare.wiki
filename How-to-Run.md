@@ -9,6 +9,6 @@
  8. Within the directory repo, open a command line (Run as Admin) or terminal.
  9. Run command `python server.py`
 
-> Please be sure to have all the variables in CONFIG.ini setup as well as the forwarding address for Twilio.
+> Please be sure to have all the variables in [CONFIG.ini](https://github.com/Daraghmeh/MusicShare/wiki/CONFIG.ini) setup as well as the forwarding address for [Twilio](https://github.com/Daraghmeh/MusicShare/wiki/Instructions-to-setup-Twilio).
 
-## Done
+## ✮ Done ✮
