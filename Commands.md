@@ -1,10 +1,16 @@
 ##**Commands**:
 > **Note:** `Keyword` is an interchangeable variable stored in the CONFIG.INI file. This is used to distinguish commands from text/values. Default `keyword` is *B*
+
 > **Note:** All commands are **NOT** case-sensitive!
 
-⦿ Texts back Commands that users are able to send to MusicShare.
+***
+
+
+⦿ Sends back a text with Commands that users are able to send to MusicShare.
+
 Song Command: `BCommands`
-Full Command List: `BCommandsFull
+
+Full Command List: `BCommandsFull`
 
 ⦿ Ping speaker in order to test connection.
 `BPing`
