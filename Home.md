@@ -2,7 +2,7 @@
 
 This wiki will provide all the needed information to started in using MusicShare. Please note, MusicShare currently supports the following techonolgies:
 
-* Bose SoundTouch Enabled Devices, such as the SoundTouch® 10,20,30 wireless music system series.
+* Bose SoundTouch Enabled Devices, such as the SoundTouch® 10,20,30 wireless music system series and etc.
 * Sound Media Content: Deezer and Spotify at the moment.
 
 ***
