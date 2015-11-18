@@ -1,4 +1,3 @@
-##**Commands**:
 > **Note:** `Keyword` is an interchangeable variable stored in the CONFIG.INI file. This is used to distinguish commands from text/values. Default `keyword` is *B*
 
 > **Note:** All commands are **NOT** case-sensitive!
