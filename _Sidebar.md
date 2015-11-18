@@ -1,5 +1,6 @@
 ###[Home](https://github.com/Daraghmeh/MusicShare/wiki)
 ###[Process Flow](https://github.com/Daraghmeh/MusicShare/wiki/Process-Flow)
+###[Team](https://github.com/Daraghmeh/MusicShare/wiki/Team)
 ###Setup
 * [Bose Speaker](https://github.com/Daraghmeh/MusicShare/wiki/Instructions-to-setup-Bose-speaker)
 * [Twilio](https://github.com/Daraghmeh/MusicShare/wiki/Instructions-to-setup-Twilio)
