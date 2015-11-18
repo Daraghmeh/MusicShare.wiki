@@ -33,7 +33,7 @@ This a very important step in order to ensure the program runs correctly. The CO
 
 `speakerAddress = http://192.168.0.222:8090/` > Direct Ip of Bose Speaker, this is found [here](https://github.com/Daraghmeh/MusicShare/wiki/Instructions-to-setup-Bose-speaker). **Port must be 8090.**
 
-`webViewAddress = localhost:4040/ > Django URL
+`webViewAddress = localhost:4040/` > Django URL
 
 ***
 
