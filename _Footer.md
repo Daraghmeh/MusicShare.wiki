@@ -1,0 +1,1 @@
+COPYRIGHT © [MusicShare](http://musicshare.me/) 2015
