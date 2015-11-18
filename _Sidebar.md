@@ -2,7 +2,7 @@
 ###[Process Flow](https://github.com/Daraghmeh/MusicShare/wiki/Process-Flow)
 ###Setup
 * [Bose Speaker](https://github.com/Daraghmeh/MusicShare/wiki/Instructions-to-setup-Bose-speaker)
-* [Twilio](https://github.com/Daraghmeh/MusicShare/wiki/Twilio)
+* [Twilio](https://github.com/Daraghmeh/MusicShare/wiki/Instructions-to-setup-Twilio)
 * [Enviroment Setup](https://github.com/Daraghmeh/MusicShare/wiki/Enviroment-Setup)
 
 ###Running
