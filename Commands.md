@@ -7,9 +7,9 @@
 
 ⦿ Sends back a text with Commands that users are able to send to MusicShare.
 
-Song Command: `BCommands`
+Song Command: `BHelp`
 
-Full Command List: `BCommandsFull`
+Full Command List: `BHelpList`
 
 ⦿ Ping speaker in order to test connection.
 `BPing`
