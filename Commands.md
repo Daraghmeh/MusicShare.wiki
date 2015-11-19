@@ -39,12 +39,12 @@ Full Command List: `BHelpList`
 
 `BTopClear` - Clears the current queue then adds this playlist.
 
-◘ **Genre Playlist** , is a playlist that will be generated using a genre type *(Rock, Jazz, and etc)*. This playlist can be as large as you like. 
+◘ **Genre Playlist** , is a playlist that will be generated using a genre type *(Rock, Jazz, and etc)*. This playlist can be as large as you like. **Note**, the genre will be selected by the current song that is playing. This is due to a limitation of media API. 
 
 **Format**: 
 `<Keyword><Source> <Genre Type> <# of songs>`
 
-`BDeezer Genre Rap 10` 
+`BDeezer Genre 10` 
 
 ***
 
